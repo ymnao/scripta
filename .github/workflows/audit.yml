@@ -127,7 +127,7 @@ jobs:
 
       - name: Create new audit issue
         if: steps.audit.outputs.has_advisories == 'true' && steps.find_issue.outputs.issue_number == ''
-        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: "Security: pnpm audit advisory 検出"
           content-filepath: audit-issue-body.md
